@@ -1,8 +1,6 @@
-# Making of Nexus overload
-
-### My thoughts on the process
-
 You can play [Nexus overload here](http://js13kgames.com/entries/nexus-overload), if you haven’t done so already!
+
+### _My thoughts on the process_
 
 ## Getting started
 
