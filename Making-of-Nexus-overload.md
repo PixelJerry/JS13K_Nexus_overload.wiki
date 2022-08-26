@@ -90,4 +90,3 @@ A lot can be done with very little. Flashing colours, twitching blocks and movin
 I had an absolute blast with the competition, it is a great way to improve my skills. I always learn tonnes of new tricks when participating in the JS13K competition. An interesting article on the Forbes website talks about “How Constraints Drive Genius”, having these kinds of constraints drive you to think ‘out of the box’, and to solve problems within these constraints. This principle  is evident in a bunch of entries.
 
 As an interesting side note, the very first game I completed was for this competition and it was an absolutely horrible game, but the experience I gained from that exercise is something that still serves me well.
-And with that I want to break into song and leave you with: https://youtu.be/VcjzHMhBtf0?t=204
